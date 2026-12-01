@@ -37,7 +37,7 @@
         "phpspec/prophecy-phpunit": "^2.0",
         "phpstan/extension-installer": "^1.2.0",
         "phpstan/phpstan": "^2.1.54",
-        "phpunit/phpunit": "^13.1.10",
+        "phpunit/phpunit": "^13.4.8",
         "squizlabs/php_codesniffer": "^4.0.1"
     },
     "config": {
