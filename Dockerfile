@@ -1,4 +1,4 @@
-FROM php:8.5-cli-alpine AS deps
+FROM php:8.6-cli-alpine AS deps
 
 WORKDIR /app
 
@@ -15,7 +15,7 @@ RUN composer install \
 	--no-dev \
 	--optimize-autoloader
 
-FROM php:8.5-cli-alpine AS app
+FROM php:8.6-cli-alpine AS app
 
 WORKDIR /var/www
 
